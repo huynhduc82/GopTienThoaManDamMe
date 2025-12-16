@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Góp Tiền Mua Phuộc RCB DB3 Line 🏍️</title>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <style>
         :root {
             --primary: #ff6b35;
@@ -16,6 +18,12 @@
             --darker: #0f0f1a;
             --light: #f8f9fa;
             --glass: rgba(255, 255, 255, 0.1);
+            --neon-cyan: #00f5ff;
+            --neon-magenta: #ff00ff;
+            --neon-purple: #a855f7;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
         }
 
         * {
@@ -25,7 +33,7 @@
         }
 
         body {
-            font-family: 'Outfit', sans-serif;
+            font-family: 'Be Vietnam Pro', sans-serif;
             background: var(--darker);
             min-height: 100vh;
             overflow-x: hidden;
@@ -39,7 +47,7 @@
             width: 100%;
             height: 100%;
             z-index: -1;
-            background: linear-gradient(135deg, var(--darker) 0%, var(--dark) 50%, #16213e 100%);
+            background: linear-gradient(135deg, #0c0c1e 0%, #1a1a3e 25%, #0f0f2a 50%, #1e1e4a 75%, #0c0c1e 100%);
         }
 
         .bg-animation::before {
@@ -49,16 +57,47 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: 
-                radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(0, 78, 137, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 50% 50%, rgba(0, 168, 107, 0.1) 0%, transparent 50%);
-            animation: pulse 8s ease-in-out infinite;
+            background:
+                radial-gradient(ellipse at 20% 80%, rgba(255, 107, 53, 0.25) 0%, transparent 40%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 245, 255, 0.2) 0%, transparent 40%),
+                radial-gradient(ellipse at 50% 50%, rgba(168, 85, 247, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 10% 30%, rgba(255, 0, 255, 0.1) 0%, transparent 35%),
+                radial-gradient(ellipse at 90% 70%, rgba(255, 215, 0, 0.15) 0%, transparent 40%);
+            /* animation: orbMove 20s ease-in-out infinite; */
+        }
+
+        @keyframes orbMove {
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(2%, -2%);
+            }
+
+            50% {
+                transform: translate(-1%, 3%);
+            }
+
+            75% {
+                transform: translate(3%, 1%);
+            }
         }
 
         @keyframes pulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.7; }
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.02);
+            }
         }
 
         /* Floating particles */
@@ -83,28 +122,70 @@
             opacity: 0.6;
         }
 
-        .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
-        .particle:nth-child(2) { left: 20%; animation-delay: 2s; }
-        .particle:nth-child(3) { left: 30%; animation-delay: 4s; }
-        .particle:nth-child(4) { left: 40%; animation-delay: 6s; }
-        .particle:nth-child(5) { left: 50%; animation-delay: 8s; }
-        .particle:nth-child(6) { left: 60%; animation-delay: 10s; }
-        .particle:nth-child(7) { left: 70%; animation-delay: 12s; }
-        .particle:nth-child(8) { left: 80%; animation-delay: 14s; }
-        .particle:nth-child(9) { left: 90%; animation-delay: 16s; }
-        .particle:nth-child(10) { left: 95%; animation-delay: 18s; }
+        .particle:nth-child(1) {
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .particle:nth-child(2) {
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .particle:nth-child(3) {
+            left: 30%;
+            animation-delay: 4s;
+        }
+
+        .particle:nth-child(4) {
+            left: 40%;
+            animation-delay: 6s;
+        }
+
+        .particle:nth-child(5) {
+            left: 50%;
+            animation-delay: 8s;
+        }
+
+        .particle:nth-child(6) {
+            left: 60%;
+            animation-delay: 10s;
+        }
+
+        .particle:nth-child(7) {
+            left: 70%;
+            animation-delay: 12s;
+        }
+
+        .particle:nth-child(8) {
+            left: 80%;
+            animation-delay: 14s;
+        }
+
+        .particle:nth-child(9) {
+            left: 90%;
+            animation-delay: 16s;
+        }
+
+        .particle:nth-child(10) {
+            left: 95%;
+            animation-delay: 18s;
+        }
 
         @keyframes float {
             0% {
                 transform: translateY(100vh) rotate(0deg);
                 opacity: 0;
             }
+
             10% {
                 opacity: 0.6;
             }
+
             90% {
                 opacity: 0.6;
             }
+
             100% {
                 transform: translateY(-100vh) rotate(720deg);
                 opacity: 0;
@@ -131,6 +212,7 @@
                 opacity: 0;
                 transform: translateY(-30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -139,73 +221,131 @@
 
         .header-badge {
             display: inline-block;
-            background: linear-gradient(135deg, var(--primary), var(--gold));
+            background: linear-gradient(135deg, var(--primary), var(--neon-magenta), var(--gold));
+            background-size: 200% 200%;
             color: white;
-            padding: 8px 20px;
+            padding: 10px 25px;
             border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 25px;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            animation: shimmer 3s ease-in-out infinite;
+            letter-spacing: 3px;
+            animation: shimmer 3s ease-in-out infinite, badgeGlow 2s ease-in-out infinite;
+            box-shadow: 0 0 30px rgba(255, 107, 53, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
         }
 
         @keyframes shimmer {
-            0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 53, 0.5); }
-            50% { box-shadow: 0 0 40px rgba(255, 215, 0, 0.8); }
+
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        @keyframes badgeGlow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(255, 107, 53, 0.5), 0 0 40px rgba(255, 107, 53, 0.3);
+                transform: scale(1);
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(255, 0, 255, 0.5), 0 0 60px rgba(255, 215, 0, 0.4);
+                transform: scale(1.02);
+            }
         }
 
         .header h1 {
-            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-size: clamp(2.2rem, 6vw, 4rem);
             font-weight: 800;
-            background: linear-gradient(135deg, #fff 0%, var(--gold) 50%, var(--primary) 100%);
+            background: linear-gradient(135deg, #fff 0%, var(--neon-cyan) 25%, var(--gold) 50%, var(--primary) 75%, var(--neon-magenta) 100%);
+            background-size: 300% 300%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            margin-bottom: 15px;
-            line-height: 1.2;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            animation: rainbowText 5s ease infinite;
+            filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.3));
+        }
+
+        @keyframes rainbowText {
+
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
         }
 
         .header p {
-            color: rgba(255, 255, 255, 0.7);
-            font-size: 1.1rem;
-            max-width: 600px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.15rem;
+            max-width: 650px;
             margin: 0 auto;
+            line-height: 1.6;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
         }
 
         /* Product Card */
         .product-card {
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
-            border-radius: 24px;
-            padding: 30px;
-            margin: 30px 0;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02));
+            border-radius: 28px;
+            padding: 35px;
+            margin: 40px 0;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            backdrop-filter: blur(20px);
             animation: fadeInUp 1s ease-out 0.3s both;
             position: relative;
             overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
         }
 
         .product-card::before {
             content: '';
             position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: linear-gradient(
-                45deg,
-                transparent,
-                rgba(255, 255, 255, 0.03),
-                transparent
-            );
-            animation: shine 4s linear infinite;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 28px;
+            padding: 2px;
+            background: linear-gradient(135deg, var(--primary), var(--neon-cyan), var(--neon-magenta), var(--gold));
+            background-size: 400% 400%;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            animation: borderGlow 4s ease infinite;
+            z-index: -1;
         }
 
-        @keyframes shine {
-            0% { transform: translateX(-50%) translateY(-50%) rotate(0deg); }
-            100% { transform: translateX(-50%) translateY(-50%) rotate(360deg); }
+        @keyframes borderGlow {
+
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(255, 107, 53, 0.3), 0 0 60px rgba(0, 245, 255, 0.15);
         }
 
         @keyframes fadeInUp {
@@ -213,6 +353,7 @@
                 opacity: 0;
                 transform: translateY(30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -229,42 +370,168 @@
             padding: 20px;
         }
 
+        /* Image Carousel */
+        .image-carousel {
+            position: relative;
+            width: 100%;
+            margin-bottom: 25px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #2a2a4a, #1a1a2e);
+        }
+
+        .carousel-container {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .carousel-slide {
+            min-width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            z-index: 10;
+        }
+
+        .carousel-btn:hover {
+            background: rgba(255, 107, 53, 0.8);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .carousel-btn.prev {
+            left: 15px;
+        }
+
+        .carousel-btn.next {
+            right: 15px;
+        }
+
+        .carousel-indicators {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+            z-index: 10;
+        }
+
+        .indicator {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .indicator.active {
+            background: var(--primary);
+            width: 24px;
+            border-radius: 4px;
+        }
+
         .product-title {
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             font-weight: 700;
             color: white;
-            margin-bottom: 15px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            background: linear-gradient(90deg, #fff, var(--gold), #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: titleShine 3s linear infinite;
+        }
+
+        @keyframes titleShine {
+            0% {
+                background-position: -200% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
         }
 
         .product-features {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 15px;
-            margin: 20px 0;
+            margin: 25px 0;
         }
 
         .feature {
             display: flex;
             align-items: center;
-            gap: 10px;
-            padding: 12px 15px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 12px;
-            transition: all 0.3s ease;
+            gap: 12px;
+            padding: 16px 18px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .feature:hover::before {
+            left: 100%;
         }
 
         .feature:hover {
-            background: rgba(255, 255, 255, 0.1);
-            transform: translateX(5px);
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(0, 245, 255, 0.1));
+            border-color: var(--primary);
+            transform: translateX(8px) scale(1.02);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.2);
         }
 
         .feature-icon {
-            font-size: 1.3rem;
+            font-size: 1.5rem;
+            filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.5));
         }
 
         .feature-text {
-            color: rgba(255, 255, 255, 0.8);
+            color: rgba(255, 255, 255, 0.9);
             font-size: 0.95rem;
+            font-weight: 500;
         }
 
         /* Progress Section */
@@ -328,8 +595,15 @@
         }
 
         @keyframes progressPulse {
-            0%, 100% { box-shadow: 0 0 10px rgba(0, 168, 107, 0.5); }
-            50% { box-shadow: 0 0 20px rgba(0, 168, 107, 0.8); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 10px rgba(0, 168, 107, 0.5);
+            }
+
+            50% {
+                box-shadow: 0 0 20px rgba(0, 168, 107, 0.8);
+            }
         }
 
         .progress-bar::after {
@@ -339,46 +613,62 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(
-                90deg,
-                transparent,
-                rgba(255, 255, 255, 0.3),
-                transparent
-            );
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.3),
+                    transparent);
             animation: progressShine 2s ease-in-out infinite;
         }
 
         @keyframes progressShine {
-            0% { transform: translateX(-100%); }
-            100% { transform: translateX(100%); }
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
         }
 
         .progress-stats {
             display: flex;
             justify-content: space-around;
-            margin-top: 25px;
+            margin-top: 30px;
             flex-wrap: wrap;
-            gap: 15px;
+            gap: 20px;
         }
 
         .stat {
             text-align: center;
-            padding: 15px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 12px;
-            min-width: 100px;
+            padding: 20px 25px;
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02));
+            border-radius: 16px;
+            min-width: 110px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s ease;
+        }
+
+        .stat:hover {
+            transform: translateY(-5px) scale(1.05);
+            background: linear-gradient(145deg, rgba(255, 215, 0, 0.15), rgba(255, 107, 53, 0.1));
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.2);
+            border-color: var(--gold);
         }
 
         .stat-value {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--gold);
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--gold), var(--neon-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.5));
         }
 
         .stat-label {
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 0.85rem;
-            margin-top: 5px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-top: 8px;
+            font-weight: 500;
         }
 
         /* Donation Options */
@@ -503,25 +793,36 @@
 
         .qr-container {
             display: inline-block;
-            background: white;
-            padding: 20px;
-            border-radius: 20px;
-            margin-bottom: 20px;
+            background: linear-gradient(135deg, #ffffff, #f0f4ff);
+            padding: 25px;
+            border-radius: 24px;
+            margin-bottom: 25px;
             position: relative;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3),
+                0 0 40px rgba(0, 245, 255, 0.2),
+                inset 0 0 30px rgba(255, 255, 255, 0.5);
+            animation: qrGlow 3s ease-in-out infinite;
         }
 
-        .qr-code {
-            width: 200px;
-            height: 200px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
-            border-radius: 10px;
-            font-size: 0.9rem;
-            color: #666;
-            text-align: center;
-            padding: 10px;
+        @keyframes qrGlow {
+
+            0%,
+            100% {
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 245, 255, 0.2);
+            }
+
+            50% {
+                box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35), 0 0 60px rgba(255, 107, 53, 0.3);
+            }
+        }
+
+        .qr-code-image {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.1));
         }
 
         .bank-info {
@@ -576,20 +877,47 @@
         /* Donate Button */
         .donate-btn {
             width: 100%;
-            padding: 18px 40px;
-            font-size: 1.2rem;
+            padding: 22px 40px;
+            font-size: 1.3rem;
             font-weight: 700;
             color: white;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            background: linear-gradient(135deg, var(--primary), var(--neon-magenta), var(--gold));
+            background-size: 200% 200%;
             border: none;
-            border-radius: 16px;
+            border-radius: 20px;
             cursor: pointer;
-            transition: all 0.3s ease;
-            margin-top: 20px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            margin-top: 25px;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 2px;
             position: relative;
             overflow: hidden;
+            animation: btnGradient 3s ease infinite, btnPulse 2s ease-in-out infinite;
+            box-shadow: 0 10px 40px rgba(255, 107, 53, 0.4), 0 0 30px rgba(255, 0, 255, 0.2);
+        }
+
+        @keyframes btnGradient {
+
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        @keyframes btnPulse {
+
+            0%,
+            100% {
+                box-shadow: 0 10px 40px rgba(255, 107, 53, 0.4), 0 0 30px rgba(255, 0, 255, 0.2);
+            }
+
+            50% {
+                box-shadow: 0 15px 50px rgba(255, 107, 53, 0.5), 0 0 50px rgba(255, 215, 0, 0.3);
+            }
         }
 
         .donate-btn::before {
@@ -599,22 +927,30 @@
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(
-                90deg,
-                transparent,
-                rgba(255, 255, 255, 0.2),
-                transparent
-            );
-            transition: left 0.5s ease;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: btnShine 2s ease infinite;
         }
 
-        .donate-btn:hover::before {
-            left: 100%;
+        @keyframes btnShine {
+            0% {
+                left: -100%;
+            }
+
+            50%,
+            100% {
+                left: 100%;
+            }
         }
 
         .donate-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.4);
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(255, 107, 53, 0.5),
+                0 0 80px rgba(255, 0, 255, 0.3),
+                0 0 100px rgba(255, 215, 0, 0.2);
+        }
+
+        .donate-btn:active {
+            transform: translateY(-2px) scale(0.98);
         }
 
         /* Supporters */
@@ -775,9 +1111,10 @@
         }
     </style>
 </head>
+
 <body>
     <div class="bg-animation"></div>
-    
+
     <div class="particles">
         <div class="particle"></div>
         <div class="particle"></div>
@@ -796,42 +1133,72 @@
         <header class="header">
             <span class="header-badge">🏍️ Đam Mê Xe Máy</span>
             <h1>Góp Tiền Mua Phuộc RCB DB3 Line</h1>
-            <p>Hãy giúp mình hoàn thành giấc mơ độ xe với bộ phuộc RCB huyền thoại! Mọi đóng góp đều được trân trọng 💖</p>
+            <p>Hãy giúp mình hoàn thành giấc mơ độ xe với bộ phuộc RCB huyền thoại! Mọi đóng góp đều được trân trọng 💖
+            </p>
         </header>
 
         <!-- Product Card -->
         <div class="product-card">
-            <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m4q2m4ogzzq9e5" 
-                 alt="Phuộc RCB DB3 Line" 
-                 class="product-image"
-                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22 viewBox=%220 0 300 300%22%3E%3Crect fill=%22%231a1a2e%22 width=%22300%22 height=%22300%22/%3E%3Ctext fill=%22%23fff%22 font-family=%22Arial%22 font-size=%2220%22 text-anchor=%22middle%22 x=%22150%22 y=%22150%22%3E🏍️ Phuộc RCB DB3%3C/text%3E%3C/svg%3E'">
-            
-            <h2 class="product-title">Phuộc RCB DB3 Line - Bình Dầu Rời - Dây Dầu Xoay 360°</h2>
-            
+            <!-- Image Carousel -->
+            <div class="image-carousel">
+                <div class="carousel-container" id="carouselContainer">
+                    <div class="carousel-slide">
+                        <img src="Hinh1.webp" alt="Phuộc RCB DB-3 Line - Hình 1">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Hinh2.webp" alt="Phuộc RCB DB-3 Line - Hình 2">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m4q2m4ogzzq9e5"
+                            alt="Phuộc RCB DB-3 Line - Shopee"
+                            onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22 viewBox=%220 0 300 300%22%3E%3Crect fill=%22%231a1a2e%22 width=%22300%22 height=%22300%22/%3E%3Ctext fill=%22%23fff%22 font-family=%22Arial%22 font-size=%2220%22 text-anchor=%22middle%22 x=%22150%22 y=%22150%22%3E🏍️ Phuộc RCB DB3%3C/text%3E%3C/svg%3E'">
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev" onclick="moveCarousel(-1)">❮</button>
+                <button class="carousel-btn next" onclick="moveCarousel(1)">❯</button>
+
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="goToSlide(0)"></span>
+                    <span class="indicator" onclick="goToSlide(1)"></span>
+                    <span class="indicator" onclick="goToSlide(2)"></span>
+                </div>
+            </div>
+
+            <h2 class="product-title">Phuộc RCB DB-3 Line | Piston 46mm Ty 16mm | Bình Dầu Rời | Dây Dầu Xoay 360°</h2>
+
             <div class="product-features">
                 <div class="feature">
                     <span class="feature-icon">🔧</span>
-                    <span class="feature-text">Bình dầu rời cao cấp</span>
+                    <span class="feature-text">Piston 46mm - Ty 16mm Titanium</span>
                 </div>
                 <div class="feature">
                     <span class="feature-icon">🔄</span>
-                    <span class="feature-text">Dây dầu xoay 360°</span>
+                    <span class="feature-text">Dây dầu xoay 360° linh hoạt</span>
                 </div>
                 <div class="feature">
                     <span class="feature-icon">🏍️</span>
-                    <span class="feature-text">Cho Exciter 135/150</span>
+                    <span class="feature-text">Exciter 135/150 - Winner/RS150R</span>
                 </div>
                 <div class="feature">
-                    <span class="feature-icon">🏆</span>
-                    <span class="feature-text">Winner X 150</span>
+                    <span class="feature-icon">⚙️</span>
+                    <span class="feature-text">Điều chỉnh 25 nấc nén/hồi</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💎</span>
+                    <span class="feature-text">Hợp kim nhôm CNC anodize</span>
                 </div>
                 <div class="feature">
                     <span class="feature-icon">⚡</span>
-                    <span class="feature-text">Độ nhún mượt mà</span>
+                    <span class="feature-text">Lực giảm chấn mạnh mẽ</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">✅</span>
+                    <span class="feature-text">Bảo hành chính hãng 12 tháng</span>
                 </div>
                 <div class="feature">
                     <span class="feature-icon">🎨</span>
-                    <span class="feature-text">Thiết kế đẹp mắt</span>
+                    <span class="feature-text">4 màu: Đen/Đỏ/Vàng/Trắng</span>
                 </div>
             </div>
         </div>
@@ -845,11 +1212,11 @@
                     <span class="target-amount">/ 3,500,000đ</span>
                 </div>
             </div>
-            
+
             <div class="progress-bar-container">
                 <div class="progress-bar" id="progressBar"></div>
             </div>
-            
+
             <div class="progress-stats">
                 <div class="stat">
                     <div class="stat-value" id="percentage">0%</div>
@@ -869,7 +1236,7 @@
         <!-- Donation Section -->
         <div class="donation-section">
             <h3 class="section-title">💰 Chọn mức đóng góp</h3>
-            
+
             <div class="donation-options">
                 <div class="donation-option" data-amount="20000">
                     <div class="donation-amount">20K</div>
@@ -906,28 +1273,26 @@
         <!-- Payment Section -->
         <div class="payment-section">
             <h3 class="payment-title">📱 Chuyển khoản ngân hàng</h3>
-            
+
             <div class="qr-container">
-                <div class="qr-code">
-                    <span>📷 Quét mã QR<br>để chuyển tiền<br><small>(Thêm QR code của bạn)</small></span>
-                </div>
+                <img src="QRCode.jpg" alt="QR Code chuyển khoản" class="qr-code-image">
             </div>
 
             <div class="bank-info">
                 <div class="bank-row">
                     <span class="bank-label">Ngân hàng</span>
-                    <span class="bank-value">MB Bank</span>
+                    <span class="bank-value">Timo Digital Bank by BVBank</span>
                 </div>
                 <div class="bank-row">
                     <span class="bank-label">Số tài khoản</span>
                     <span class="bank-value">
-                        <span id="accountNumber">0123456789</span>
+                        <span id="accountNumber">0967021345</span>
                         <button class="copy-btn" onclick="copyToClipboard('accountNumber')">Copy</button>
                     </span>
                 </div>
                 <div class="bank-row">
                     <span class="bank-label">Chủ tài khoản</span>
-                    <span class="bank-value">NGUYEN VAN A</span>
+                    <span class="bank-value">DANG HUYNH DUC</span>
                 </div>
                 <div class="bank-row">
                     <span class="bank-label">Nội dung CK</span>
@@ -946,7 +1311,7 @@
         <!-- Supporters Section -->
         <div class="supporters-section">
             <h3 class="section-title">❤️ Những người đã ủng hộ</h3>
-            
+
             <div class="supporters-list">
                 <div class="supporter">
                     <div class="supporter-avatar">🦸</div>
@@ -988,9 +1353,11 @@
             <div class="message-box">
                 <div class="message-emoji">🙏</div>
                 <p class="message-text">
-                    Cảm ơn các bạn đã ghé thăm trang này! Mình là một người đam mê xe máy và đang cố gắng tích góp để mua bộ phuộc RCB DB3 cho con Exciter yêu quý. 
+                    Cảm ơn các bạn đã ghé thăm trang này! Mình là một người đam mê xe máy và đang cố gắng tích góp để
+                    mua bộ phuộc RCB DB3 cho con Exciter yêu quý.
                     <br><br>
-                    Mọi đóng góp dù nhỏ hay lớn đều rất có ý nghĩa với mình. Sau khi mua được, mình sẽ làm video review và cảm ơn tất cả mọi người!
+                    Mọi đóng góp dù nhỏ hay lớn đều rất có ý nghĩa với mình. Sau khi mua được, mình sẽ làm video review
+                    và cảm ơn tất cả mọi người!
                     <br><br>
                     <strong>Lưu ý:</strong> Đây là trang vui vẻ, hãy ủng hộ nếu bạn thấy vui! 🎉
                 </p>
@@ -1000,8 +1367,9 @@
 
         <!-- Footer -->
         <footer class="footer">
-            <p>Made with ❤️ bởi một người đam mê xe | 
-               <a href="https://shopee.vn/Phu%E1%BB%99c-RCB-DB3-Line-B%C3%ACnh-D%E1%BA%A7u-R%E1%BB%9Di-D%C3%A2y-D%E1%BA%A7u-Xoay-360%C2%B0-Exciter-135-150-%E2%80%93-WinnerX-150-i.1074214119.41276163752" target="_blank">Xem sản phẩm trên Shopee</a>
+            <p>Made with ❤️ bởi một người đam mê xe |
+                <a href="https://shopee.vn/Phu%E1%BB%99c-RCB-DB3-Line-B%C3%ACnh-D%E1%BA%A7u-R%E1%BB%9Di-D%C3%A2y-D%E1%BA%A7u-Xoay-360%C2%B0-Exciter-135-150-%E2%80%93-WinnerX-150-i.1074214119.41276163752"
+                    target="_blank">Xem sản phẩm trên Shopee</a>
             </p>
         </footer>
     </div>
@@ -1010,15 +1378,46 @@
     <div class="toast" id="toast"></div>
 
     <script>
+        // Carousel functionality
+        let currentSlide = 0;
+        const totalSlides = 3;
+
+        function moveCarousel(direction) {
+            currentSlide += direction;
+            if (currentSlide < 0) currentSlide = totalSlides - 1;
+            if (currentSlide >= totalSlides) currentSlide = 0;
+            updateCarousel();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateCarousel();
+        }
+
+        function updateCarousel() {
+            const container = document.getElementById('carouselContainer');
+            container.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+            // Update indicators
+            document.querySelectorAll('.indicator').forEach((indicator, index) => {
+                indicator.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        // Auto-play carousel
+        setInterval(() => {
+            moveCarousel(1);
+        }, 5000); // Change slide every 5 seconds
+
         // Initialize with demo values
         let currentTotal = 850000;
         const targetAmount = 3500000;
         const donors = 4;
 
         // Update progress on load
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             updateProgress(currentTotal);
-            
+
             // Animate progress bar
             setTimeout(() => {
                 document.getElementById('progressBar').style.width = ((currentTotal / targetAmount) * 100) + '%';
@@ -1038,7 +1437,7 @@
 
         // Handle donation option selection
         document.querySelectorAll('.donation-option').forEach(option => {
-            option.addEventListener('click', function() {
+            option.addEventListener('click', function () {
                 document.querySelectorAll('.donation-option').forEach(opt => opt.classList.remove('selected'));
                 this.classList.add('selected');
                 document.getElementById('customAmount').value = '';
@@ -1046,7 +1445,7 @@
         });
 
         // Handle custom amount
-        document.getElementById('customAmount').addEventListener('input', function() {
+        document.getElementById('customAmount').addEventListener('input', function () {
             if (this.value) {
                 document.querySelectorAll('.donation-option').forEach(opt => opt.classList.remove('selected'));
             }
@@ -1064,7 +1463,7 @@
         function handleDonate() {
             const selected = document.querySelector('.donation-option.selected');
             const customAmount = document.getElementById('customAmount').value;
-            
+
             let amount = 0;
             if (customAmount) {
                 amount = parseInt(customAmount);
@@ -1074,7 +1473,7 @@
 
             if (amount > 0) {
                 showToast('Cảm ơn bạn! Vui lòng chuyển ' + formatCurrency(amount) + ' theo thông tin bên dưới 💖');
-                
+
                 // Scroll to bank info
                 document.querySelector('.bank-info').scrollIntoView({ behavior: 'smooth', block: 'center' });
             } else {
@@ -1087,7 +1486,7 @@
             const toast = document.getElementById('toast');
             toast.textContent = message;
             toast.classList.add('show');
-            
+
             setTimeout(() => {
                 toast.classList.remove('show');
             }, 3000);
@@ -1106,4 +1505,5 @@
         });
     </script>
 </body>
+
 </html>
